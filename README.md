@@ -1,10 +1,10 @@
 # MasaMasa — site
 
-MasaMasa uygulamasının tanıtım (landing) sayfası ve gizlilik/koşullar sayfası.
+MasaMasa uygulamasının tanıtım (landing) sayfası. Gizlilik ve koşullar montilabs.co sitesinde.
 
 - `index.html` — landing
-- `gizlilik.html` — Gizlilik Politikası & Kullanım Koşulları
+- `gizlilik.html`, `privacy.html`: `montilabs.co/masamasa/privacy` adresine yönlendirir (uygulamanın 1.0 sürümü buraya gelir, silme)
 
-Canlı: https://dogancanh.github.io/masamasa-site/ · Gizlilik: https://dogancanh.github.io/masamasa-site/gizlilik.html
+Canlı: https://dogancanh.github.io/masamasa-site/ · Gizlilik: https://montilabs.co/masamasa/privacy/tr
 
-İletişim: dhirdavatcioglu@yahoo.com
+İletişim: info@montilabs.co
